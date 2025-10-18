@@ -1,0 +1,154 @@
+.a:hover {
+    background-color: royalblue;
+    box-shadow: 25px 35px 0 0 gold;
+    transition: 5s linear;
+}
+
+
+h1 {
+    text-align: center;
+    margin: 15px 0;
+    /* font-size: 48px; */
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(180deg, #ff9205, #fd3434);
+    color: #333333; 
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
+
+header p {
+    font-size: 1rem;
+    color: #000000;
+    max-width: 700px;
+    margin: 10px auto; /* ЗМІНЕНО: Додано верхній та нижній відступ */
+    padding: 5px 10px; /* ДОДАНО: Невеликий внутрішній відступ */
+    background-color: rgba(255, 255, 255, 0.8); /* ДОДАНО: Напівпрозорий фон */
+    border-radius: 8px; /* ДОДАНО: Закруглені кути */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* ДОДАНО: Невелика тінь */
+}
+
+nav {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    gap: 12px;
+    background-color: #00a2ff;
+    padding: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333; 
+    padding: 10px 20px;
+    border-radius: 8px; 
+    background: rgb(238, 255, 0);
+    transition: 0.3s ease-in-out; 
+    font-weight: 600;
+    width: 100%; 
+    text-align: center;
+}
+
+nav a:hover {
+    background: #ff9205; 
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+.a {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #00a2ff; 
+}
+
+.info { 
+    display: flex;
+    flex-direction: column; 
+    gap: 20px; 
+    padding: 10px 0;
+}
+
+article {
+    /* ЗМІНЕНО: Встановлено ширину 80% */
+    width: 80%; 
+    /* ДОДАНО: Центрування картки на сторінці */
+    margin: 0 auto; 
+    
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+    padding: 15px; 
+    background-color: white; 
+    border-radius: 8px;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(204, 0, 255, 0.589);
+}
+
+article img {
+    width: 80%; 
+    height: auto;
+    border-radius: 8px; 
+    margin-bottom: 10px;
+}
+
+.article-but {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #ff9205;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s ease-in-out;
+}
+
+.article-but:hover {
+    background-color: #fd3434;
+}
+
+/* ДОДАНО: Стилі для основного зображення в <main> */
+.main-image {
+    /* ЗМІНЕНО: Застосування стилів, схожих на картки */
+    display: block;
+    max-width: 80%;
+    height: auto;
+    margin: 30px auto; /* Центрування та відступи */
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+    transition: 0.3s ease-in-out;
+}
+
+.main-image:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+
+footer {
+    background: #4CAF50; 
+    color: white; 
+    padding: 15px 0;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center; 
+}
+
+header h1 {
+    font-size: 2.6rem;
+}
+
+
+.logo-auto {
+    border-radius: 50%;
+}
